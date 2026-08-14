@@ -40,7 +40,7 @@
       custom: ["Ukuran dan warna custom"]
     },
     {
-      name: "Lemari Sliding 6 Pintu Full Cermin",
+      name: "Lemari Swing 6 Pintu Full Cermin",
       price: "Rp 5.550.000",
       image: "images/Lemari-6-pintu.jpg",
       desc: "Lemari pakaian berukuran besar dengan enam panel pintu geser bercermin. Solusi ideal untuk kebutuhan penyimpanan maksimal tanpa mengurangi kesan modern dan elegan pada ruangan.",
